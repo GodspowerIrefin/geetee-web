@@ -1,0 +1,47 @@
+# ---- Dependencies (restored via composer install / npm install) ----
+/vendor
+/node_modules
+
+# ---- Environment & secrets ----
+# Never commit these. .env.example is the tracked template.
+.env
+.env.*
+!.env.example
+
+# ---- Database dumps ----
+# Real dumps contain password hashes and subscriber PII.
+# database/schema.sql (structure only, no rows) IS tracked.
+*.sql
+!database/schema.sql
+*.sql.gz
+*.dump
+
+# ---- Build output (regenerate with: npm run build) ----
+/public/build
+/public/hot
+
+# ---- Laravel runtime ----
+# public/storage must be a symlink, created by: php artisan storage:link
+/public/storage
+/storage/*.key
+/storage/pail
+/.phpunit.cache
+.phpunit.result.cache
+
+# ---- Local tooling ----
+/auth.json
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# ---- Editors / OS ----
+/.idea
+/.vscode
+/.zed
+/.fleet
+/.nova
+.DS_Store
+Thumbs.db
+*.swp
+*~

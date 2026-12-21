@@ -1,0 +1,8 @@
+# Uploaded media IS tracked in this repository (project decision).
+#
+# Laravel's default ignores everything in this directory. We override that so a
+# fresh clone renders the real site (hero slides, team photos, logos, certs).
+#
+# Note: files uploaded through the admin panel at runtime will now show up as
+# untracked changes here. Commit them deliberately, or revert this file to
+# Laravel's default ("*" plus "!.gitignore") to go back to ignoring uploads.
