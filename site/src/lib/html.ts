@@ -86,6 +86,29 @@ export function plain(value: string | null | undefined, limit?: number): string 
   return text;
 }
 
+/**
+ * Normalises a link stored in the database.
+ *
+ * Pages are written as directory indexes (`/contact/index.html`), so an
+ * internal link needs a trailing slash to resolve on a plain static host.
+ * Stored values like "/contact" or "services" would otherwise 404.
+ */
+export function href(value: string | null | undefined, fallback = "/"): string {
+  const raw = (value ?? "").trim();
+  if (raw === "") return fallback;
+
+  // External, mail, phone and in-page links pass through untouched.
+  if (/^(https?:|mailto:|tel:|#)/i.test(raw)) return raw;
+
+  const [pathPart = "", rest = ""] = raw.split(/(?=[?#])/, 2);
+  const path = pathPart.startsWith("/") ? pathPart : `/${pathPart}`;
+
+  // A path ending in a file extension is a real file, not a directory.
+  if (/\.[a-z0-9]{2,5}$/i.test(path)) return path + rest;
+
+  return (path.endsWith("/") ? path : path + "/") + rest;
+}
+
 /** Joins class names, dropping blanks. */
 export function cx(...names: (string | false | null | undefined)[]): string {
   return names.filter(Boolean).join(" ");

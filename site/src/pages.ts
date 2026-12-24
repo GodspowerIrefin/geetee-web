@@ -7,7 +7,7 @@
 
 import type { Content, Service } from "./lib/content.js";
 import { banner, cta, page } from "./lib/layout.js";
-import { esc, formatDate, list, plain, raw, stars } from "./lib/html.js";
+import { esc, formatDate, href, list, plain, raw, stars } from "./lib/html.js";
 
 /** A file to write, relative to the output directory. */
 export interface Output {
@@ -27,6 +27,25 @@ interface AboutFeature {
 interface AboutStat {
   number: string;
   label: string;
+}
+
+/** Mirrors the fallback hero in home.blade.php when no slides are stored. */
+function fallbackSlide(s: Content["settings"]): Content["heroSlides"][number] {
+  return {
+    title: s.get("hero_title", "Professional Tax Services"),
+    subtitle: s.get("hero_subtitle", "for your success."),
+    description: s.get(
+      "hero_description",
+      "Expert guidance in tax preparation, consulting, notary services, and more. We provide comprehensive solutions to help you navigate complex processes with confidence.",
+    ),
+    buttonText: s.get("hero_button_text", "Schedule a free consultation"),
+    buttonUrl: "/contact/",
+    backgroundImage: null,
+    contactText: s.get(
+      "hero_contact_text",
+      "Schedule a consultation to discuss your needs and goals today",
+    ),
+  };
 }
 
 function sectionTitle(eyebrow: string, title: string, lead?: string): string {
@@ -49,8 +68,8 @@ function serviceCard(service: Service): string {
       <div class="tp-service-thumb mb-20">
          <img src="${esc(image)}" alt="${esc(service.title)}" class="img-fluid tp-round-15" loading="lazy" width="400" height="260">
       </div>
-      ${service.icon ? `<span class="tp-service-icon d-inline-block mb-15"><i class="${esc(service.icon)}"></i></span>` : ""}
-      <h3 class="tp-service-title fs-24 fw-500 mb-10">
+      <h3 class="tp-service-title fs-24 fw-500 mb-10 d-flex align-items-center gap-2">
+         ${service.icon ? `<i class="${esc(service.icon)} tp-text-theme-secondary fs-20" aria-hidden="true"></i>` : ""}
          <a href="/services/${esc(service.slug)}/">${esc(service.title)}</a>
       </h3>
       <p class="mb-20">${esc(blurb)}</p>
@@ -66,35 +85,58 @@ export function home(content: Content): Output {
   const slides = content.heroSlides;
   const features = s.objectList<AboutFeature>("about_features_json");
   const statistics = s.objectList<AboutStat>("about_statistics_json");
-  const featured = content.services.filter((x) => x.isFeatured);
-  const showcase = (featured.length > 0 ? featured : content.services).slice(0, 6);
+  // Featured services lead, the rest follow — the home page shows up to six.
+  const showcase = [
+    ...content.services.filter((x) => x.isFeatured),
+    ...content.services.filter((x) => !x.isFeatured),
+  ].slice(0, 6);
   const reviews = content.testimonials.slice(0, 6);
 
-  const hero =
-    slides.length > 0
-      ? `<section class="tp-hero-area p-relative">
-   <div class="swiper tp-hero-slider-active">
+  /**
+   * Hero slider.
+   *
+   * The markup matches home.blade.php because the theme's own scripts depend on
+   * it: slider-init.js initialises `.tp-hero-slider-zoom` and paginates into
+   * `.tp-hero-slider-pagenation`, and main.js turns `data-background` into a
+   * background-image. Renaming any of that leaves the slider dead.
+   */
+  const heroSlides = slides.length > 0 ? slides : [fallbackSlide(s)];
+
+  const hero = `<div class="slider-container tp-hero-area fix p-relative">
+   <div class="swiper tp-hero-slider-zoom">
       <div class="swiper-wrapper">
-         ${slides
+         ${heroSlides
            .map((slide) => {
-             const bg = media(slide.backgroundImage);
-             return `<div class="swiper-slide">
-            <div class="tp-hero-item p-relative d-flex align-items-center" ${
-              bg
-                ? `style="background-image:url('${esc(bg)}');background-size:cover;background-position:center;"`
-                : ""
-            }>
-               <div class="tp-hero-overlay"></div>
-               <div class="container p-relative">
-                  <div class="row">
-                     <div class="col-lg-9">
-                        <div class="tp-hero-content">
-                           ${slide.subtitle ? `<span class="tp-hero-subtitle tp-text-theme-secondary fw-500 d-inline-block mb-15">${esc(slide.subtitle)}</span>` : ""}
-                           <h2 class="tp-hero-title tp-text-common-white fs-60 fs-xs-32 fw-600 mb-20">${esc(slide.title)}</h2>
-                           ${slide.description ? `<p class="tp-text-grey-3 mb-35 fs-18">${esc(plain(slide.description, 220))}</p>` : ""}
-                           <div class="tp-hero-btn d-flex flex-wrap gap-3">
-                              <a href="${esc(slide.buttonUrl || "/contact/")}" class="tp-btn-lg d-inline-block tp-round-15 fs-16 tp-bg-theme-secondary tp-text-common-white fw-500">${esc(slide.buttonText || "Get started")}</a>
-                              <a href="/services/" class="tp-btn-lg tp-btn-outline d-inline-block tp-round-15 fs-16 tp-text-common-white fw-500">Our services</a>
+             const bg = media(slide.backgroundImage) ?? "/assets/img/hero/bg.jpg";
+             return `<div class="swiper-slide" data-title="${esc(slide.title)}">
+            <div class="tp-hero-singles p-relative">
+               <div class="tp-hero-bg bg-position" data-background="${esc(bg)}"></div>
+               <div class="tp-hero-overlay-left" aria-hidden="true"></div>
+               <div class="container">
+                  <div class="row align-items-end">
+                     <div class="col-lg-7 tp-hero-spacing">
+                        <div class="tp-hero-content-wrapper">
+                           <h2 class="tp-hero-title text fw-600 fs-lg-50 fs-xs-34 ls-m-3 tp-text-common-white lh-1 mb-25">
+                              ${esc(slide.title)}
+                              ${slide.subtitle ? `<span class="tp-ff-heading text-italic tp-text-theme-secondary fw-400">${esc(slide.subtitle)}</span>` : ""}
+                           </h2>
+                           ${slide.description ? `<p class="text2 mb-50 tp-text-grey-3">${esc(plain(slide.description, 240))}</p>` : ""}
+                           <div class="tp-hero-btn text3">
+                              <a href="${esc(href(slide.buttonUrl, "/contact/"))}" class="tp-btn-xl d-inline-block lh-0 tp-round-15 fs-16 tp-bg-theme-primary ls-0 tp-btn-switch-animation tp-text-common-white fw-500">
+                                 <span class="d-flex align-items-center justify-content-center">
+                                    <span class="btn-text">${esc(slide.buttonText || "Schedule a free consultation")}</span>
+                                    <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                    <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                                 </span>
+                              </a>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="col-lg-5">
+                        <div class="tp-hero-contact tp-round-4 mb-100 tp-slider-para-home">
+                           <p class="tp-text-grey-3 mb-25">${esc(slide.contactText || "Schedule a consultation to discuss your needs and goals today")}</p>
+                           <div class="tp-hero-contact-btn">
+                              <a href="/contact/" class="fw-500 tp-text-common-white d-flex justify-content-between align-items-center">Contact us <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
                            </div>
                         </div>
                      </div>
@@ -105,14 +147,99 @@ export function home(content: Content): Output {
            })
            .join("\n")}
       </div>
-      <div class="tp-hero-pagination swiper-pagination"></div>
    </div>
-</section>`
-      : "";
+   <div class="tp-hero-slider-navigate p-absolute">
+      <div class="container">
+         <div class="row">
+            <div class="col-12">
+               <div class="tp-hero-slider-pagenation"></div>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>`;
+
+  /**
+   * About band.
+   *
+   * Mirrors the about section of home.blade.php: the image collage with its
+   * decorative shape, the purecounter years-of-service tile, the checklist and
+   * the call to action. The counter is driven by data-purecounter-* attributes,
+   * which purecounter.js reads.
+   */
+  const founded = Number(s.get("about_founded", "2022")) || 2022;
+  const years = Math.max(1, new Date().getFullYear() - founded);
+  const checklist = features.length > 0
+    ? features.slice(0, 3).map((f) => f.title)
+    : [
+        "Expert tax preparation with maximum refund guarantee",
+        "Complete administrative services under one roof",
+        `Trusted service since ${founded} in ${s.get("about_location", "Windsor Mill, MD")}`,
+      ];
+
+  const aboutBand = `<div class="tp-about-area p-relative fix mt-50">
+   <div class="container-fluid gx-0">
+      <div class="row gx-20">
+         <div class="col-lg-6">
+            <div class="tp-about-thumb-wrap">
+               <div class="row gx-20">
+                  <div class="col-lg-7 col-md-7 col-sm-7 mb-20">
+                     <div class="tp-about-thumb mr-15 p-relative">
+                        <img class="thumb w-100" src="/assets/img/about/thumb.jpg" alt="${esc(s.get("site_name"))}" loading="lazy">
+                        <img class="tp-about-shape p-absolute d-none d-sm-block" src="/assets/img/about/shape.png" alt="" aria-hidden="true">
+                     </div>
+                  </div>
+                  <div class="col-lg-5 col-md-5 col-sm-5 mb-20">
+                     <div class="tp-about-thumb-2 h-100 fix tp-round-4">
+                        <img class="w-100 tp-round-4 mb-20" src="/assets/img/about/thumb-2.jpg" alt="Professional services" loading="lazy">
+                        <div class="tp-bg-theme-secondary text-center text-white pt-60 pb-35 tp-round-4 h-100">
+                           <h2 class="fs-70 text-white"><span data-purecounter-duration="1" data-purecounter-end="${years}" class="purecounter">0</span>+</h2>
+                           <p class="fw-500 fs-18 ls-m-2 text-white">Years of trusted service<br> in ${esc(s.get("about_location", "Windsor Mill, MD"))}</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="col-lg-6">
+            <div class="tp-about-right p-relative">
+               <div>
+                  <span class="tp-section-subtitle fw-500 tp-text-grey-1 d-flex align-items-center gap-2 mb-10">About ${esc(s.get("site_name", "Geetee Management Services"))}</span>
+                  <h2 class="tp-section-title fw-600 fs-50 fs-lg-40 fs-xs-30 lh-1 mb-25">${esc(s.get("about_tagline", "We Go the Extra Mile, Building Lasting Customer Relationships"))}</h2>
+                  <div class="tp-text-grey-2 mb-30">${raw(s.get("about_description_content"))}</div>
+                  <div class="tp-about-list mb-40">
+                     <ul>
+                        ${checklist
+                          .map(
+                            (item, i) => `<li class="d-flex align-items-center ${i === checklist.length - 1 ? "" : "mb-15"}">
+                           <span class="tp-about-list-icon mr-15">
+                              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 0C4.48 0 0 4.48 0 10C0 15.52 4.48 20 10 20C15.52 20 20 15.52 20 10C20 4.48 15.52 0 10 0ZM8 15L3 10L4.41 8.59L8 12.17L15.59 4.58L17 6L8 15Z" fill="currentColor"/></svg>
+                           </span>
+                           <span class="tp-text-grey-2">${esc(item)}</span>
+                        </li>`,
+                          )
+                          .join("\n                        ")}
+                     </ul>
+                  </div>
+                  <div class="tp-about-btn">
+                     <a href="/about/" class="tp-btn-xl d-inline-block lh-0 tp-round-15 fs-16 tp-bg-theme-primary ls-0 tp-btn-switch-animation tp-text-common-white fw-500">
+                        <span class="d-flex align-items-center justify-content-center">
+                           <span class="btn-text">Learn More About Us</span>
+                           <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                           <span class="btn-icon"><i class="fa-sharp fa-regular fa-arrow-right"></i></span>
+                        </span>
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>`;
 
   const statsBlock =
     statistics.length > 0
-      ? `<section class="tp-counter-area pt-80 pb-50 tp-bg-theme-primary">
+      ? `<div class="tp-counter-area pt-80 pb-50 tp-bg-theme-primary">
    <div class="container">
       <div class="row">
          ${statistics
@@ -127,42 +254,77 @@ export function home(content: Content): Output {
            .join("\n")}
       </div>
    </div>
-</section>`
+</div>`
       : "";
 
-  const body = `${hero}
-
-<section class="tp-about-area pt-120 pb-90">
+  const homeFaqs = content.faqs.slice(0, 6);
+  const faqBand =
+    homeFaqs.length > 0
+      ? `<div class="tp-faq-area fix mt-10 pt-120 pb-90">
    <div class="container">
-      <div class="row align-items-center">
-         <div class="col-lg-6 mb-30">
-            <div class="tp-about-content">
-               <span class="tp-section-subtitle tp-text-theme-secondary fw-500 d-inline-block mb-10">About us</span>
-               <h2 class="tp-section-title fs-40 fs-xs-26 fw-500 mb-20">${esc(s.get("about_tagline", "Always Going the Extra Mile"))}</h2>
-               <div class="tp-about-text mb-30">${raw(s.get("about_description_content"))}</div>
-               <a href="/about/" class="tp-btn-lg d-inline-block tp-round-15 fs-16 tp-bg-theme-primary tp-text-common-white fw-500">More about us</a>
-            </div>
+      <div class="row">
+         <div class="col-lg-5 mb-40">
+            <span class="tp-section-subtitle fw-500 tp-text-theme-secondary d-flex align-items-center gap-2 mb-10">Our FAQs</span>
+            <h2 class="tp-section-title fs-40 fs-xs-26 fw-500 mb-25">Frequently asked <span class="text-italic tp-ff-heading fw-400">questions</span></h2>
+            <p class="mb-30">Answers to the questions we hear most often. If yours isn't here, get in touch.</p>
+            <a href="/faqs/" class="tp-btn-lg d-inline-block tp-round-15 fs-16 tp-bg-theme-primary tp-text-common-white fw-500">See all FAQs</a>
          </div>
-         <div class="col-lg-6 mb-30">
-            <div class="row">
-               ${list(
-                 features.slice(0, 4),
-                 (feature) => `<div class="col-md-6 mb-25">
-                  <div class="tp-about-feature h-100 p-25 tp-round-15 border-full-1">
-                     <h4 class="fs-20 fw-500 mb-10">${esc(feature.title)}</h4>
-                     <p class="mb-0">${esc(plain(feature.description, 130))}</p>
+         <div class="col-lg-7">
+            <div class="accordion" id="homeFaqAccordion">
+               ${homeFaqs
+                 .map(
+                   (faq, i) => `<div class="accordion-item mb-15 tp-round-15 border-full-1 overflow-hidden">
+                  <h3 class="accordion-header">
+                     <button class="accordion-button ${i === 0 ? "" : "collapsed"} fw-500" type="button" data-bs-toggle="collapse" data-bs-target="#home-faq-${i}" aria-expanded="${i === 0}" aria-controls="home-faq-${i}">${esc(faq.question)}</button>
+                  </h3>
+                  <div id="home-faq-${i}" class="accordion-collapse collapse ${i === 0 ? "show" : ""}" data-bs-parent="#homeFaqAccordion">
+                     <div class="accordion-body">${raw(faq.answer)}</div>
                   </div>
                </div>`,
-               )}
+                 )
+                 .join("\n               ")}
             </div>
          </div>
       </div>
    </div>
-</section>
+</div>`
+      : "";
+
+  const latestPosts = content.posts.slice(0, 3);
+  const blogBand =
+    latestPosts.length > 0
+      ? `<div class="tp-blog-area pt-120 pb-90 tp-bg-grey-1">
+   <div class="container">
+      ${sectionTitle("From the blog", "Latest insights")}
+      <div class="row">
+         ${latestPosts
+           .map(
+             (post) => `<div class="col-lg-4 col-md-6 mb-30">
+            <div class="tp-blog-item h-100 tp-round-15 bg-white overflow-hidden">
+               <div class="tp-blog-thumb">
+                  <img src="${esc(media(post.image) ?? PLACEHOLDER)}" alt="${esc(post.title)}" class="img-fluid" loading="lazy" width="400" height="260">
+               </div>
+               <div class="p-25">
+                  ${post.publishedAt ? `<span class="tp-blog-date fs-14 tp-text-theme-secondary d-block mb-10">${esc(formatDate(post.publishedAt))}</span>` : ""}
+                  <h3 class="fs-22 fw-500 mb-10"><a href="/blog/${esc(post.slug)}/">${esc(post.title)}</a></h3>
+                  <p class="mb-0">${esc(plain(post.excerpt || post.content, 120))}</p>
+               </div>
+            </div>
+         </div>`,
+           )
+           .join("\n")}
+      </div>
+   </div>
+</div>`
+      : "";
+
+  const body = `${hero}
+
+${aboutBand}
 
 ${statsBlock}
 
-<section class="tp-service-area pt-120 pb-90">
+<div class="tp-service-area pt-120 pb-90">
    <div class="container">
       ${sectionTitle("What we do", "Our services", s.get("site_tagline"))}
       <div class="row">
@@ -178,9 +340,9 @@ ${statsBlock}
          </div>
       </div>
    </div>
-</section>
+</div>
 
-<section class="tp-testimonial-area pt-120 pb-90 tp-bg-grey-1" id="reviews">
+<div class="tp-testimonial-area pt-120 pb-90 tp-bg-grey-1" id="reviews">
    <div class="container">
       ${sectionTitle("Reviews", "What our clients say")}
       <div class="row">
@@ -198,7 +360,11 @@ ${statsBlock}
          )}
       </div>
    </div>
-</section>
+</div>
+
+${faqBand}
+
+${blogBand}
 
 ${cta(content)}`;
 
@@ -500,12 +666,16 @@ export function portfolioIndex(content: Content): Output {
            content.projects,
            (project) => `<div class="col-lg-4 col-md-6 mb-30">
             <div class="tp-portfolio-item h-100 tp-round-15 border-full-1 overflow-hidden">
-               <div class="tp-portfolio-thumb">
-                  <img src="${esc(media(project.image) ?? PLACEHOLDER)}" alt="${esc(project.title)}" class="img-fluid" loading="lazy" width="400" height="280">
-               </div>
+               ${
+                 project.image
+                   ? `<div class="tp-portfolio-thumb">
+                  <img src="${esc(media(project.image))}" alt="${esc(project.title)}" class="img-fluid" loading="lazy" width="400" height="280">
+               </div>`
+                   : ""
+               }
                <div class="p-25">
                   <h3 class="fs-22 fw-500 mb-10"><a href="/portfolio/${esc(project.slug)}/">${esc(project.title)}</a></h3>
-                  <p class="mb-0">${esc(plain(project.description, 120))}</p>
+                  <p class="mb-0">${esc(plain(project.shortDescription || project.description, 130))}</p>
                </div>
             </div>
          </div>`,

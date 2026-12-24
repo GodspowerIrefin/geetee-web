@@ -6,7 +6,8 @@
       "description": "Expert guidance in tax preparation, consulting, notary services, and more. We provide comprehensive solutions to help you navigate complex processes with confidence.",
       "buttonText": "Schedule a free consultation",
       "buttonUrl": "/contact",
-      "backgroundImage": "hero-slides/J3Ncvl576zVdyKrf15HKW31DKrqlFCQRsVRkNiGX.jpg"
+      "backgroundImage": "hero-slides/J3Ncvl576zVdyKrf15HKW31DKrqlFCQRsVRkNiGX.jpg",
+      "contactText": "Schedule a consultation to discuss your needs and goals today"
     },
     {
       "title": "Accurate & Fast Fingerprinting Services",
@@ -14,7 +15,8 @@
       "description": "Professional, secure fingerprinting (FBI/FD-258 & Livescan), background checks, and mobile on-site \r\nservice. Same-day appointments, ID verification, and fast electronic submission.",
       "buttonText": "Book online now",
       "buttonUrl": "/services",
-      "backgroundImage": "hero-slides/PS5WyvWxCmSL0cklKVFVaWthSETZ256FXzITlE7J.png"
+      "backgroundImage": "hero-slides/PS5WyvWxCmSL0cklKVFVaWthSETZ256FXzITlE7J.png",
+      "contactText": "Schedule a consultation to discuss your needs and goals today"
     },
     {
       "title": "Quality Administrative Solutions",
@@ -22,7 +24,8 @@
       "description": "Streamline your operations with our expert administrative support, tailored to meet your unique needs. From data management to task automation, we handle the details so you can focus on growth",
       "buttonText": "Schedule a free consultation",
       "buttonUrl": "/contact",
-      "backgroundImage": "hero-slides/YUTFMjtaPb3mLlCfxNfHV2LJOhZlq92iVNf1lT6n.jpg"
+      "backgroundImage": "hero-slides/YUTFMjtaPb3mLlCfxNfHV2LJOhZlq92iVNf1lT6n.jpg",
+      "contactText": "Schedule a consultation to discuss your needs and goals today"
     }
   ],
   "services": [
@@ -161,63 +164,70 @@
       "title": "Livescan electronic fingerprinting — $45 (single submission)",
       "slug": "livescan-electronic-fingerprinting-45-single-submission",
       "description": "Livescan electronic fingerprinting — $45 (single submission)",
+      "shortDescription": "Livescan electronic fingerprinting — $45 (single submission)",
       "image": null,
       "client": "General",
-      "completedAt": null
+      "completedAt": "2050-04-15"
     },
     {
       "id": "22",
       "title": "Individual Tax Return Processing Platform",
       "slug": "individual-tax-return-processing-platform",
       "description": "Created a streamlined platform for processing individual tax returns with automated error checking, maximum refund calculations, and secure document management. Reduced processing time by 60% while ensuring accuracy.",
+      "shortDescription": "Streamlined platform for individual tax returns with automated processing.",
       "image": null,
       "client": "Geetee Management Services",
-      "completedAt": null
+      "completedAt": "2024-02-28"
     },
     {
       "id": "23",
       "title": "USCIS Form Management System",
       "slug": "uscis-form-management-system",
       "description": "Developed a comprehensive system for managing USCIS forms including I-130, I-485, and N-400 applications. Features document checklist automation, deadline tracking, and client communication portal.",
+      "shortDescription": "Comprehensive USCIS form management with automated checklists and tracking.",
       "image": null,
       "client": "Immigration Services Network",
-      "completedAt": null
+      "completedAt": "2024-08-15"
     },
     {
       "id": "25",
       "title": "Life Insurance Needs Assessment Tool",
       "slug": "life-insurance-needs-assessment",
       "description": "Created an interactive tool for assessing life insurance needs based on family situation, income, debts, and future goals. Includes policy comparison features and premium calculators.",
+      "shortDescription": "Interactive tool for life insurance needs assessment and policy comparison.",
       "image": null,
       "client": "Financial Protection Alliance",
-      "completedAt": null
+      "completedAt": "2024-06-30"
     },
     {
       "id": "26",
       "title": "Maryland MVA Services Portal",
       "slug": "maryland-mva-services-portal",
       "description": "Developed a customer portal for Maryland MVA services including vehicle registration renewals, title transfers, and appointment scheduling. Integrated with state systems for real-time processing.",
+      "shortDescription": "Customer portal for Maryland MVA services with real-time processing.",
       "image": null,
       "client": "Maryland Vehicle Services",
-      "completedAt": null
+      "completedAt": "2024-09-15"
     },
     {
       "id": "27",
       "title": "Digital Fingerprinting Management System",
       "slug": "digital-fingerprinting-management",
       "description": "Built a comprehensive system for managing digital fingerprinting appointments, FBI submissions, and background check tracking. Includes secure data handling and compliance features.",
+      "shortDescription": "Comprehensive digital fingerprinting management with secure data handling.",
       "image": null,
       "client": "Security Services Group",
-      "completedAt": null
+      "completedAt": "2024-11-30"
     },
     {
       "id": "28",
       "title": "Event Photography Portfolio Platform",
       "slug": "event-photography-portfolio",
       "description": "Created a stunning portfolio platform for showcasing event and commercial photography work. Features client galleries, booking system, and automated delivery of edited photos.",
+      "shortDescription": "Portfolio platform for event photography with client galleries and booking.",
       "image": null,
       "client": "Professional Photographers Network",
-      "completedAt": null
+      "completedAt": "2024-07-31"
     }
   ],
   "posts": [
@@ -234,287 +244,287 @@
     {
       "name": "Emily Rodriguez",
       "role": "Marketing Director",
-      "content": "",
+      "content": "The Family Life and Relationship Building program strengthened our family relationships and gave us tools to communicate better. Our family is closer than ever thanks to what we learned. The online format made it accessible despite our busy schedules.",
       "rating": 5,
       "image": null
     },
     {
       "name": "David Thompson",
       "role": "Student",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community. The mentorship component was especially valuable.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Lisa Williams",
       "role": "Non-Profit Director",
-      "content": "",
+      "content": "The Community Outreach Training equipped me with practical skills to serve others effectively. I've been able to start several successful community initiatives that are making a real difference in people's lives.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Jennifer Martinez",
       "role": "Teacher",
-      "content": "",
+      "content": "I was skeptical at first, but the Character Development Workshop exceeded my expectations. The content was relevant and the impact has been lasting. I now incorporate these principles in my classroom management.",
       "rating": 4,
       "image": null
     },
     {
       "name": "James Wilson",
       "role": "Entrepreneur",
-      "content": "",
+      "content": "The online format made it possible for me to participate despite my busy schedule. The quality of instruction was excellent and the community support was amazing. I've applied these leadership principles in growing my business.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Vincenzo Rice PhD",
       "role": "Entrepreneur",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Jude Borer",
       "role": "CEO",
-      "content": "",
+      "content": "The family life program strengthened our relationships and gave us tools to communicate better. Our family is closer than ever thanks to what we learned.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Llewellyn Bins II",
       "role": "Officer",
-      "content": "",
+      "content": "CKLS doesn't just teach concepts - they help you apply them in real life. The mentorship and ongoing support have been invaluable to my personal growth.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Baron Koelpin",
       "role": "Team Lead",
-      "content": "",
+      "content": "The family life program strengthened our relationships and gave us tools to communicate better. Our family is closer than ever thanks to what we learned.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Miss Genevieve Kunde DDS",
       "role": "Executive",
-      "content": "",
+      "content": "I was skeptical at first, but the character development workshop exceeded my expectations. The content was relevant and the impact has been lasting.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Rhea Mann",
       "role": "Specialist",
-      "content": "",
+      "content": "The leadership principles I learned have helped me in every area of life - work, family, and community involvement. I highly recommend CKLS programs to anyone seeking growth.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Lisette Barrows",
       "role": "Administrator",
-      "content": "",
+      "content": "The online format made it possible for me to participate despite my busy schedule. The quality of instruction was excellent and the community support was amazing.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Antonetta Dibbert",
       "role": "Team Lead",
-      "content": "",
+      "content": "CKLS programs are exceptional in their depth and practical application. The instructors are knowledgeable and truly care about each participant's growth.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Pattie Torp",
       "role": "CEO",
-      "content": "",
+      "content": "CKLS doesn't just teach concepts - they help you apply them in real life. The mentorship and ongoing support have been invaluable to my personal growth.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Fredrick Tromp",
       "role": "Pastor",
-      "content": "",
+      "content": "The online format made it possible for me to participate despite my busy schedule. The quality of instruction was excellent and the community support was amazing.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Mrs. Santina Altenwerth PhD",
       "role": "Coordinator",
-      "content": "",
+      "content": "The leadership program at CKLS completely transformed my approach to management. I learned to lead with integrity and purpose, which has made a tremendous impact on my team and organization.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Kacey Lind",
       "role": "Consultant",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Elissa Wisozk MD",
       "role": "Student",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Lacey Bergstrom",
       "role": "Entrepreneur",
-      "content": "",
+      "content": "CKLS helped me develop strong character foundations that guide my daily decisions. The biblical principles combined with practical application have been life-changing.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Dr. Donato Nolan",
       "role": "Student",
-      "content": "",
+      "content": "The online format made it possible for me to participate despite my busy schedule. The quality of instruction was excellent and the community support was amazing.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Shyann O'Conner Jr.",
       "role": "Volunteer",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Charlie McLaughlin",
       "role": "Teacher",
-      "content": "",
+      "content": "CKLS doesn't just teach concepts - they help you apply them in real life. The mentorship and ongoing support have been invaluable to my personal growth.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Johann O'Conner",
       "role": "Specialist",
-      "content": "",
+      "content": "CKLS programs are exceptional in their depth and practical application. The instructors are knowledgeable and truly care about each participant's growth.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Reymundo Mante",
       "role": "Officer",
-      "content": "",
+      "content": "The leadership program at CKLS completely transformed my approach to management. I learned to lead with integrity and purpose, which has made a tremendous impact on my team and organization.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Noelia Hand",
       "role": "Representative",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Gavin Leannon",
       "role": "Entrepreneur",
-      "content": "",
+      "content": "CKLS helped me develop strong character foundations that guide my daily decisions. The biblical principles combined with practical application have been life-changing.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Mr. Jamaal Torphy",
       "role": "Volunteer",
-      "content": "",
+      "content": "CKLS doesn't just teach concepts - they help you apply them in real life. The mentorship and ongoing support have been invaluable to my personal growth.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Prof. Caleigh Dibbert",
       "role": "Coordinator",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Krystel Purdy MD",
       "role": "Analyst",
-      "content": "",
+      "content": "The family life program strengthened our relationships and gave us tools to communicate better. Our family is closer than ever thanks to what we learned.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Jeramie Swaniawski",
       "role": "Officer",
-      "content": "",
+      "content": "As a young person, the Youth Leadership Academy gave me confidence and direction. I now have the skills and character to make a positive difference in my community.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Bertrand Gutkowski",
       "role": "Team Lead",
-      "content": "",
+      "content": "The community outreach training equipped me with practical skills to serve others effectively. I've been able to start several successful community initiatives.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Henry Treutel",
       "role": "Analyst",
-      "content": "",
+      "content": "The community outreach training equipped me with practical skills to serve others effectively. I've been able to start several successful community initiatives.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Norene Batz",
       "role": "Team Lead",
-      "content": "",
+      "content": "The family life program strengthened our relationships and gave us tools to communicate better. Our family is closer than ever thanks to what we learned.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Miss Lorna Gutmann DDS",
       "role": "Director",
-      "content": "",
+      "content": "The leadership program at CKLS completely transformed my approach to management. I learned to lead with integrity and purpose, which has made a tremendous impact on my team and organization.",
       "rating": 4,
       "image": null
     },
     {
       "name": "Maria Rodriguez",
       "role": "Small Business Owner",
-      "content": "",
+      "content": "Geetee Management Services has been handling my business taxes for two years now. They always find deductions I never knew about and their service is professional and affordable. I highly recommend them!",
       "rating": 5,
       "image": null
     },
     {
       "name": "James Thompson",
       "role": "Retiree",
-      "content": "",
+      "content": "The life insurance consultation was excellent. They took time to understand my family's needs and found a policy that fits perfectly within our budget. Great customer service!",
       "rating": 5,
       "image": null
     },
     {
       "name": "Sarah Johnson",
       "role": "Working Mother",
-      "content": "",
+      "content": "I was dreading dealing with the MVA for my car registration, but Geetee made it so easy! Same-day service and no long lines. They truly go the extra mile for their customers.",
       "rating": 5,
       "image": null
     },
     {
       "name": "Michael Chen",
       "role": "IT Professional",
-      "content": "",
+      "content": "Needed FBI fingerprinting for a new job and they handled everything professionally and quickly. The electronic fingerprinting was much faster than I expected. Excellent service!",
       "rating": 4,
       "image": null
     },
     {
       "name": "Linda Washington",
       "role": "Nurse",
-      "content": "",
+      "content": "The tax preparation service saved me so much time and stress. They explained everything clearly and got me a bigger refund than I expected. Will definitely be back next year!",
       "rating": 4,
       "image": null
     },
     {
       "name": "Robert Kim",
       "role": "Engineer",
-      "content": "",
+      "content": "Geetee helped my wife and me with our green card application documents. Their guidance was invaluable and they made sure everything was properly organized before submission. Highly professional team!",
       "rating": 5,
       "image": null
     },
     {
       "name": "Patricia Davis",
       "role": "Teacher",
-      "content": "",
+      "content": "I needed notary services for some important documents and they were so accommodating. Even offered mobile service when I couldn't make it to their office. Outstanding customer care!",
       "rating": 4,
       "image": null
     }
@@ -835,7 +845,7 @@
     {
       "title": "Title Service Agent License",
       "description": "This certificate indicates that the entity is licensed as a Title Service Agent in accordance with the application provisions of the Maryland Vehicle Law, to engage in the business of transporting to and from the Administration, Motor Vehicle Certifications of Title, Registrations, Driver's Licenses, Certified Copies of Records and other related documents.",
-      "image": null,
+      "image": "certifications/oZDQGy1sxOJRA6Gz1IfX67Qtu1pDCcKDH0mtIzOK.jpg",
       "issuer": "Maryland Department of Transportation Motor Vehicle Administration"
     }
   ],

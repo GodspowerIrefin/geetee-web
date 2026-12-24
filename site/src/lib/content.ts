@@ -52,6 +52,7 @@ export interface Project {
   title: string;
   slug: string;
   description: string;
+  shortDescription: string;
   image: string | null;
   client: string | null;
   completedAt: string | null;
@@ -110,6 +111,7 @@ export interface HeroSlide {
   buttonText: string | null;
   buttonUrl: string | null;
   backgroundImage: string | null;
+  contactText: string | null;
 }
 
 /** Content in a form that survives JSON serialisation. */
@@ -298,6 +300,7 @@ export function loadContent(dumpPath: string): Content {
       buttonText: nullable(r, "button_text"),
       buttonUrl: nullable(r, "button_url"),
       backgroundImage: nullable(r, "background_image"),
+      contactText: nullable(r, "contact_text"),
     }),
   );
 
@@ -323,9 +326,13 @@ export function loadContent(dumpPath: string): Content {
     title: str(r, "title"),
     slug: str(r, "slug"),
     description: str(r, "description"),
+    shortDescription: str(r, "short_description"),
     image: nullable(r, "image") ?? nullable(r, "featured_image"),
     client: nullable(r, "client_name") ?? nullable(r, "client"),
-    completedAt: nullable(r, "completed_at") ?? nullable(r, "completion_date"),
+    completedAt:
+      nullable(r, "completed_at") ??
+      nullable(r, "completion_date") ??
+      nullable(r, "end_date"),
   }));
 
   const posts: Post[] = table("posts")
@@ -342,7 +349,7 @@ export function loadContent(dumpPath: string): Content {
   const testimonials: Testimonial[] = active(table("testimonials")).map((r) => ({
     name: str(r, "name", "Client"),
     role: nullable(r, "position") ?? nullable(r, "company") ?? nullable(r, "role"),
-    content: str(r, "content") || str(r, "message"),
+    content: str(r, "testimonial") || str(r, "content") || str(r, "message"),
     rating: Math.min(5, Math.max(1, Number(r["rating"] ?? 5) || 5)),
     image: nullable(r, "image") ?? nullable(r, "photo") ?? nullable(r, "avatar"),
   }));
@@ -377,7 +384,7 @@ export function loadContent(dumpPath: string): Content {
   ).map((r) => ({
     title: str(r, "title") || str(r, "name"),
     description: str(r, "description"),
-    image: nullable(r, "image") ?? nullable(r, "certificate_image"),
+    image: nullable(r, "image_path") ?? nullable(r, "image") ?? nullable(r, "certificate_image"),
     issuer: nullable(r, "issuer") ?? nullable(r, "issued_by"),
   }));
 

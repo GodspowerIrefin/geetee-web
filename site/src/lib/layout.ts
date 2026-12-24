@@ -534,6 +534,27 @@ ${STYLESHEETS.map((f) => `   <link href="/assets/css/${f}" rel="stylesheet">`).j
       .btn:hover, .btn:focus,
       .tp-btn:hover, .tp-btn:focus,
       .tp-btn-lg:hover, .tp-btn-lg:focus { color: #fff !important; }
+
+      /*
+       * The theme gives every <input> a white border, which suits the dark
+       * footer but makes fields invisible on the light contact form. Restore a
+       * visible edge there, and give all controls a clear focus ring.
+       */
+      .tp-contact-form .form-control {
+         border: 1px solid #ced4da;
+      }
+      .tp-contact-form .form-control:focus {
+         border-color: var(--primary-color);
+         box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary-color) 25%, transparent);
+      }
+      .tp-contact-form .form-label {
+         font-weight: 500;
+         margin-bottom: 6px;
+      }
+      :where(a, button, input, textarea, select):focus-visible {
+         outline: 2px solid var(--primary-color);
+         outline-offset: 2px;
+      }
    </style>
 ${meta.head ?? ""}
 </head>
@@ -596,7 +617,7 @@ ${footer(content)}
 
    <script src="/assets/js/vendor/jquery.js"></script>
 ${SCRIPTS.map((f) => `   <script defer src="/assets/js/${f}"></script>`).join("\n")}
-   <script defer src="/assets/js/site.js"></script>
+   <script type="module" src="/assets/js/site.js"></script>
 ${meta.scripts ?? ""}
 </body>
 </html>`;
