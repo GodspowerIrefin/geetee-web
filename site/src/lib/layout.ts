@@ -572,6 +572,17 @@ ${STYLESHEETS.map((f) => `   <link href="/assets/css/${f}" rel="stylesheet">`).j
          opacity: 1 !important;
       }
 
+      /*
+       * Hero text is white. Until the background photo downloads there is
+       * nothing behind it, so the heading sits white-on-white and is
+       * unreadable. Fall back to the brand colour, which the photo then covers.
+       */
+      .tp-hero-bg {
+         background-color: var(--primary-color);
+         background-size: cover;
+         background-position: center;
+      }
+
       .tp-contact-form .form-control {
          border: 1px solid #ced4da;
       }
