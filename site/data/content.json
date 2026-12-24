@@ -1,0 +1,939 @@
+{
+  "heroSlides": [
+    {
+      "title": "Professional Tax Consulting Services",
+      "subtitle": "helping you navigate complex processes with confidence",
+      "description": "Expert guidance in tax preparation, consulting, notary services, and more. We provide comprehensive solutions to help you navigate complex processes with confidence.",
+      "buttonText": "Schedule a free consultation",
+      "buttonUrl": "/contact",
+      "backgroundImage": "hero-slides/J3Ncvl576zVdyKrf15HKW31DKrqlFCQRsVRkNiGX.jpg"
+    },
+    {
+      "title": "Accurate & Fast Fingerprinting Services",
+      "subtitle": "for employment, licensing, background checks, and more",
+      "description": "Professional, secure fingerprinting (FBI/FD-258 & Livescan), background checks, and mobile on-site \r\nservice. Same-day appointments, ID verification, and fast electronic submission.",
+      "buttonText": "Book online now",
+      "buttonUrl": "/services",
+      "backgroundImage": "hero-slides/PS5WyvWxCmSL0cklKVFVaWthSETZ256FXzITlE7J.png"
+    },
+    {
+      "title": "Quality Administrative Solutions",
+      "subtitle": "tailored to meet your unique needs.",
+      "description": "Streamline your operations with our expert administrative support, tailored to meet your unique needs. From data management to task automation, we handle the details so you can focus on growth",
+      "buttonText": "Schedule a free consultation",
+      "buttonUrl": "/contact",
+      "backgroundImage": "hero-slides/YUTFMjtaPb3mLlCfxNfHV2LJOhZlq92iVNf1lT6n.jpg"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Tax Preparation and Filing",
+      "slug": "tax-preparation-filing",
+      "description": "<p>Professional income tax preparation and online tax filing for individuals, families, and small businesses. Our experts ensure you get your maximum tax refund guaranteed by identifying all eligible deductions, credits, and incentives.</p>",
+      "shortDescription": "Professional tax preparation and filing services with maximum refund guarantee.",
+      "image": "services/Eoni5gNDnfh7dijnN5sBj0q2sSXFyHzN4jX5nhWj.jpg",
+      "icon": "fas fa-calculator",
+      "features": [
+        "\"[\\\"Federal and state tax returns\\\"",
+        "\\\"E-filing for faster refunds\\\"",
+        "\\\"Audit support and representation\\\"",
+        "\\\"Tax planning consultations\\\"",
+        "\\\"Complex situations handling\\\"]\""
+      ],
+      "isFeatured": true,
+      "categoryId": "1"
+    },
+    {
+      "id": "3",
+      "title": "Financial Protection with Life Insurance",
+      "slug": "financial-protection-life-insurance",
+      "description": "<p>Protect your family's future with our tailored life insurance solutions. We work with top providers to offer strategies that provide financial security in times of need.</p>",
+      "shortDescription": "Comprehensive life insurance and financial protection strategies.",
+      "image": "services/DC7DNxJUba5Y8McLEIl5ciicvbBewnq58jZe5BBH.jpg",
+      "icon": "fas fa-shield-alt",
+      "features": [
+        "\"[\\\"Term",
+        "whole",
+        "and universal life insurance\\\"",
+        "\\\"Needs assessment\\\"",
+        "\\\"Policy comparisons\\\"",
+        "\\\"Estate planning integration\\\"",
+        "\\\"Ongoing policy reviews\\\"]\""
+      ],
+      "isFeatured": true,
+      "categoryId": "1"
+    },
+    {
+      "id": "4",
+      "title": "Tag and Title Services",
+      "slug": "tag-title-services",
+      "description": "<p>Skip the long lines at the Maryland Motor Vehicle Administration (MVA). We offer fast, convenient, and affordable tag and title services right here in Maryland, open five days a week.</p>",
+      "shortDescription": "Fast and convenient Maryland MVA tag and title services.",
+      "image": "services/71Ed7i7okpTqGPIRPxpeS4g7lv0XuhbE4EgkQsmg.png",
+      "icon": "fas fa-car",
+      "features": [
+        "\"[\\\"Vehicle registration renewals\\\"",
+        "\\\"Title transfers\\\"",
+        "\\\"Duplicate titles and tags\\\"",
+        "\\\"Handicap placards\\\"",
+        "\\\"Commercial vehicle services\\\"]\""
+      ],
+      "isFeatured": false,
+      "categoryId": "1"
+    },
+    {
+      "id": "5",
+      "title": "FBI Fingerprinting and Notary Services",
+      "slug": "fbi-fingerprinting-notary-services",
+      "description": "<p>We provide secure, federally compliant fingerprinting services for FBI and ATF submissions. Whether you need fingerprints for an FBI Identity History Summary, ATF Form 1, 4, or 7, or other federal licensing purposes — our certified technicians ensure accuracy, privacy, and fast turnaround.<br>Our certified fingerprint technicians are trained in federal-level compliance and operate using FBI\u0002approved FD-258 cards and digital Livescan systems.<br>We serve individuals, firearm dealers, security personnel, and contractors requiring FBI or ATF clearance. We provide fast, accurate fingerprinting and identity verification services for employment, licensing, immigration, background checks, and more. Certified technicians, secure handling, and electronic submission to federal agencies.</p><p><strong>Three quick benefits are:</strong></p><ul><li>Same-day or appointment scheduling (walk-ins welcome)</li><li>Certified Livescan and FD-258 fingerprinting for federal &amp; state submissions</li><li>Mobile on-site fingerprinting for groups, schools, and businesses<br><br><strong>1. FBI Fingerprinting (Identity History Summary Checks)</strong></li></ul><p>We capture fingerprints for submission to the FBI for Identity History Summary Checks. This service is required for personal review, visa, adoption, or court-related verification.</p><p><strong>Includes:</strong> FD-258 fingerprint capture, submission instructions, and confirmation.<br><strong>Turnaround:</strong> 3–5 business days (depending on FBI processing).</p><p><strong>2. ATF Fingerprinting (Forms 1, 4, and 7)</strong></p><p>Required for National Firearms Act (NFA) applications, firearm transfers, and federal firearm licenses. We provide compliant FD-258 cards with all required fields and ORI numbers for ATF.</p><p><strong>Common Uses:</strong></p><ul><li>ATF Form 1 (Making an NFA Firearm)</li><li>ATF Form 4 (Transfer of an NFA Firearm)</li><li>ATF Form 7 (Federal Firearms License)</li></ul><p><strong>3. FD-258 Fingerprint Cards</strong></p><p>We use official FBI-approved FD-258 cards with blue lines. Cards are printed on-site after electronic capture or done manually using ink.</p><p><strong>Output Options:</strong></p><ul><li>Physical card for mailing</li><li>Scanned copy (optional, for records)</li></ul><p><strong>4. Digital Livescan with FD-258 Printing</strong></p><p>Capture fingerprints digitally and print them onto FD-258 cards for submission to federal agencies that require hard copies.</p><p><strong>Benefits:</strong> Cleaner prints, fewer rejections, and faster processes.</p><p><strong>5. Mobile Federal Fingerprinting (optional if applicable)</strong><br>For agencies or contractors needing multiple FBI/ATF captures, we provide on-site federal fingerprinting.</p><p><strong>Group minimums apply.</strong><br><a href=\"/contact\">Contact Us</a> to schedule a mobile visit.</p>",
+      "shortDescription": "We provide secure, federally compliant fingerprinting services for FBI and ATF submissions. Whether \r\nyou need fingerprints for an FBI Identity History Summary, ATF Form 1, 4, or 7, or other federal licensing \r\npurposes — our certified technicians ensure accuracy, privacy, and fast turnaround.",
+      "image": "services/s3yhLYuO9g3wqIQkK5my7vzv5VntkLKtGIUdM83z.png",
+      "icon": "fas fa-fingerprint",
+      "features": [
+        "\"[\\\"Electronic fingerprinting for background checks\\\"",
+        "\\\"Submissions to FBI and state agencies\\\"",
+        "\\\"Ideal for employment",
+        "licensing",
+        "immigration",
+        "or adoption\\\"",
+        "\\\"Document notarization for affidavits",
+        "powers of attorney",
+        "and more\\\"",
+        "\\\"Mobile notary options available upon request\\\"",
+        "\\\"Walk-ins welcome during business hours\\\"]\""
+      ],
+      "isFeatured": false,
+      "categoryId": "1"
+    },
+    {
+      "id": "6",
+      "title": "Professional Photography",
+      "slug": "professional-photography",
+      "description": "<p>Capture your special moments with our in-house professional photographer specializing in event and commercial photography.</p>",
+      "shortDescription": "Professional event and commercial photography services.",
+      "image": "services/Ce7XNOsjiU1OakXVYWEVz1RGHdQEuoJzmsTSyEZr.jpg",
+      "icon": "fas fa-camera",
+      "features": [
+        "\"[\\\"Event coverage\\\"",
+        "\\\"Commercial shoots\\\"",
+        "\\\"Photo editing\\\"",
+        "\\\"Digital delivery\\\"",
+        "\\\"Custom packages\\\"]\""
+      ],
+      "isFeatured": false,
+      "categoryId": "2"
+    },
+    {
+      "id": "7",
+      "title": "Copy, Print, and Scan Services",
+      "slug": "copy-print-scan-services",
+      "description": "<p>Convenient on-site black and white printing, copying, and scanning for all your document needs.</p>",
+      "shortDescription": "On-site printing, copying, and scanning services.",
+      "image": "services/53bRMZfZxWqZYqEe8srfvurJWY6sDiPdqqAuWisp.jpg",
+      "icon": "fas fa-print",
+      "features": [
+        "\"[\\\"High-volume copying\\\"",
+        "\\\"Digital scanning\\\"",
+        "\\\"Binding and laminating\\\"",
+        "\\\"Self-service options\\\"",
+        "\\\"Quick turnaround\\\"]\""
+      ],
+      "isFeatured": false,
+      "categoryId": "2"
+    }
+  ],
+  "serviceCategories": [
+    {
+      "id": "1",
+      "name": "Geetee Management Services",
+      "slug": "geetee-management-services"
+    },
+    {
+      "id": "2",
+      "name": "Eminent One",
+      "slug": "eminent-one"
+    }
+  ],
+  "projects": [
+    {
+      "id": "21",
+      "title": "Livescan electronic fingerprinting — $45 (single submission)",
+      "slug": "livescan-electronic-fingerprinting-45-single-submission",
+      "description": "Livescan electronic fingerprinting — $45 (single submission)",
+      "image": null,
+      "client": "General",
+      "completedAt": null
+    },
+    {
+      "id": "22",
+      "title": "Individual Tax Return Processing Platform",
+      "slug": "individual-tax-return-processing-platform",
+      "description": "Created a streamlined platform for processing individual tax returns with automated error checking, maximum refund calculations, and secure document management. Reduced processing time by 60% while ensuring accuracy.",
+      "image": null,
+      "client": "Geetee Management Services",
+      "completedAt": null
+    },
+    {
+      "id": "23",
+      "title": "USCIS Form Management System",
+      "slug": "uscis-form-management-system",
+      "description": "Developed a comprehensive system for managing USCIS forms including I-130, I-485, and N-400 applications. Features document checklist automation, deadline tracking, and client communication portal.",
+      "image": null,
+      "client": "Immigration Services Network",
+      "completedAt": null
+    },
+    {
+      "id": "25",
+      "title": "Life Insurance Needs Assessment Tool",
+      "slug": "life-insurance-needs-assessment",
+      "description": "Created an interactive tool for assessing life insurance needs based on family situation, income, debts, and future goals. Includes policy comparison features and premium calculators.",
+      "image": null,
+      "client": "Financial Protection Alliance",
+      "completedAt": null
+    },
+    {
+      "id": "26",
+      "title": "Maryland MVA Services Portal",
+      "slug": "maryland-mva-services-portal",
+      "description": "Developed a customer portal for Maryland MVA services including vehicle registration renewals, title transfers, and appointment scheduling. Integrated with state systems for real-time processing.",
+      "image": null,
+      "client": "Maryland Vehicle Services",
+      "completedAt": null
+    },
+    {
+      "id": "27",
+      "title": "Digital Fingerprinting Management System",
+      "slug": "digital-fingerprinting-management",
+      "description": "Built a comprehensive system for managing digital fingerprinting appointments, FBI submissions, and background check tracking. Includes secure data handling and compliance features.",
+      "image": null,
+      "client": "Security Services Group",
+      "completedAt": null
+    },
+    {
+      "id": "28",
+      "title": "Event Photography Portfolio Platform",
+      "slug": "event-photography-portfolio",
+      "description": "Created a stunning portfolio platform for showcasing event and commercial photography work. Features client galleries, booking system, and automated delivery of edited photos.",
+      "image": null,
+      "client": "Professional Photographers Network",
+      "completedAt": null
+    }
+  ],
+  "posts": [
+    {
+      "title": "Unlocking Financial Clarity: The Essential Guide to Professional Tax Consulting Services in 2025",
+      "slug": "unlocking-financial-clarity-the-essential-guide-to-professional-tax-consulting-services-in-2025",
+      "excerpt": "Unlocking Financial Clarity",
+      "content": "<p>As we navigate the complexities of the 2025 tax season, one thing remains crystal clear: taxes aren't just a once-a-year chore—they're a year-round opportunity to safeguard your financial future. With evolving regulations, rising compliance demands, and economic uncertainties, relying on DIY tax software or outdated advice can cost you dearly in refunds, penalties, or missed deductions. Enter <strong>professional tax consulting services</strong>: your strategic ally in turning tax obligations into tangible advantages.</p><p>At Geetee Management Services in Windsor Mill, MD, we've helped hundreds of individuals, families, and businesses optimize their tax positions since 2022. In this comprehensive guide, we'll demystify what professional tax consulting entails, explore its benefits, highlight key services, and share actionable tips tailored to 2025's landscape. Whether you're a small business owner eyeing expansion or a family planning for retirement, read on to discover how expert guidance can transform your fiscal health.</p><h2>What Are Professional Tax Consulting Services?</h2><p>Professional tax consulting goes beyond basic filing—it's a proactive, personalized approach to tax strategy. Certified consultants, often CPAs (Certified Public Accountants) or Enrolled Agents (EAs), analyze your financial ecosystem to minimize liabilities while maximizing opportunities. Unlike generic software, consultants interpret nuances in federal, state (like Maryland's), and local tax codes, adapting strategies to your unique situation.</p><p>In 2025, with the IRS emphasizing digital reporting and AI-driven audits, the role of consultants has never been more critical. They ensure compliance amid changes like the extended Qualified Business Income (QBI) deduction and new green energy incentives under the Inflation Reduction Act's ongoing provisions.</p><h3>Why 2025 Is a Pivotal Year for Tax Planning</h3><p>The tax year 2025 brings a mix of continuity and shifts:</p><ul><li><strong>Inflation Adjustments</strong>: Standard deductions rise to $15,000 for singles and $30,000 for married couples filing jointly, per IRS projections.</li><li><strong>SALT Cap Extension</strong>: The $10,000 state and local tax deduction cap persists, hitting Maryland residents hard with high property taxes.</li><li><strong>Corporate Minimum Tax</strong>: Businesses face a 15% alternative minimum tax on book income for those with over $1 billion in revenue—impacting mid-sized firms indirectly through supply chains.</li><li><strong>Emerging Focus Areas</strong>: Enhanced credits for electric vehicles (up to $7,500) and home energy efficiency, plus new rules for remote work deductions.</li></ul><p>A professional consultant deciphers these, ensuring you're not just compliant but competitive.</p><h2>The Core Benefits of Engaging a Tax Consultant</h2><p>Hiring a tax professional isn't an expense—it's an investment yielding 3-5x returns through savings and efficiency. Here's why:</p><h3>1. <strong>Maximized Refunds and Deductions</strong></h3><p>Consultants uncover overlooked opportunities. For instance, in 2025, self-employed individuals can leverage the Home Office Deduction more flexibly with simplified methods, potentially saving thousands. Our clients last year averaged 20% higher refunds by stacking credits like the Child Tax Credit (now $2,000 per qualifying child, partially refundable).</p><h3>2. <strong>Risk Mitigation and Audit Defense</strong></h3><p>The IRS audited 0.4% of individual returns in 2024, but that's rising with automated tools. Consultants prepare bulletproof documentation, representing you in audits—a service that can prevent penalties up to 20% of underpaid taxes.</p><h3>3. <strong>Strategic Long-Term Planning</strong></h3><p>Taxes intersect with life goals. Consultants model scenarios for retirement contributions (e.g., maxing Roth IRAs at $7,000), business expansions, or estate planning. For Maryland businesses, they navigate the state's 8.25% corporate tax rate while optimizing pass-through entity elections.</p><h3>4. <strong>Time and Stress Savings</strong></h3><p>The average American spends 13 hours on taxes annually. Delegate to a consultant, and reclaim that time for what matters—family, growth, or relaxation.</p><h3>Real-World Impact: A Quick Case Study</h3><p>Consider Sarah, a Windsor Mill entrepreneur running a boutique consulting firm. Facing 2024's end-of-year rush, she partnered with Geetee for QBI optimization and R&amp;D credits. Result? A $12,000 refund and a customized quarterly strategy, freeing her to scale operations in 2025.</p><h2>Key Services Offered by Professional Tax Consultants</h2><p>At Geetee Management Services, our suite of services is designed for Windsor Mill's diverse community—immigrants building new lives, families juggling expenses, and businesses fueling local growth. Here's a breakdown:</p><h3>Individual and Family Tax Services</h3><ul><li><strong>Personal Income Tax Preparation</strong>: E-filing with accuracy, including Schedule A itemizations for Maryland's high-cost living.</li><li><strong>Credit Optimization</strong>: Navigating Earned Income Tax Credit (up to $7,830 for families) and education credits like the American Opportunity Credit ($2,500 max).</li><li><strong>Immigration-Linked Tax Advice</strong>: For non-residents, ensuring ITIN applications align with tax residency rules.</li></ul><h3>Business Tax Consulting</h3><ul><li><strong>Entity Formation and Compliance</strong>: Choosing S-Corp vs. LLC for Maryland's pass-through taxation.</li><li><strong>Payroll and Sales Tax Management</strong>: Automating withholdings to avoid the state's 6% sales tax pitfalls.</li><li><strong>International Tax Support</strong>: Handling FATCA reporting for cross-border clients.</li></ul><h3>Specialized 2025 Offerings</h3><ul><li><strong>Sustainable Business Incentives</strong>: Guidance on the Clean Energy Production Credit for Maryland solar adopters.</li><li><strong>Digital Asset Taxation</strong>: Reporting crypto transactions under new IRS Form 1099-DA requirements starting in 2026 (prep now!).</li><li><strong>Estate and Trust Planning</strong>: Leveraging the $13.61 million federal exemption before potential sunsets.</li></ul><p>We also bundle these with administrative services like notarization and document prep, creating a one-stop solution.</p><h2>How to Choose the Right Tax Consultant for You</h2><p>Not all consultants are created equal. Here's a checklist:</p><ul><li><strong>Credentials</strong>: Seek CPAs, EAs, or tax attorneys licensed in Maryland.</li><li><strong>Experience</strong>: Look for 5+ years in your niche (e.g., small business or immigration).</li><li><strong>Technology Integration</strong>: Firms using secure portals like ours ensure HIPAA-compliant data handling.</li><li><strong>Fee Structure</strong>: Flat fees ($300-$1,500 for individuals) vs. hourly ($200+); avoid contingency-based to dodge biases.</li><li><strong>Local Expertise</strong>: Windsor Mill pros understand Baltimore County's property tax nuances.</li></ul><p>Vet via reviews on Trustpilot (we're proud of our 4.9/5 rating) and initial consultations—ours are free!</p><h2>Common Tax Myths Debunked for 2025</h2><ul><li><strong>Myth: \"I'm Not Rich Enough for a Consultant\"</strong> – Even low-income filers benefit; VITA programs complement, but pros unlock more.</li><li><strong>Myth: \"Extensions Mean No Penalties\"</strong> – File by April 15, 2025, or face 5% monthly failure-to-file fees.</li><li><strong>Myth: \"Gig Workers Skip Self-Employment Tax\"</strong> – 15.3% applies; deduct half on your return.</li></ul><h2>Final Thoughts: Partner with Geetee for Tax Season Triumph</h2><p>In 2025's dynamic tax environment, professional consulting isn't optional—it's essential for financial empowerment. At Geetee Management Services, we're committed to delivering over 90% client satisfaction through ethical, innovative strategies. Whether it's reclaiming your maximum refund or architecting business growth, let's collaborate.</p><p>Ready to elevate your tax game? [Schedule a free consultation today]({{ route('contact') }}) or reach out at our Windsor Mill office. Your path to prosperity starts with one informed step.</p><p><i>Geetee Management Services: Tax, Immigration, and Administrative Excellence Since 2022.</i><br>&nbsp;</p>",
+      "image": "posts/JT52CXmEKesNSf6FbmQ7BSnMCkM9U2Szl6Qgrt6N.png",
+      "publishedAt": "2025-10-22 09:56:00"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Emily Rodriguez",
+      "role": "Marketing Director",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "David Thompson",
+      "role": "Student",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Lisa Williams",
+      "role": "Non-Profit Director",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Jennifer Martinez",
+      "role": "Teacher",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "James Wilson",
+      "role": "Entrepreneur",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Vincenzo Rice PhD",
+      "role": "Entrepreneur",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Jude Borer",
+      "role": "CEO",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Llewellyn Bins II",
+      "role": "Officer",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Baron Koelpin",
+      "role": "Team Lead",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Miss Genevieve Kunde DDS",
+      "role": "Executive",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Rhea Mann",
+      "role": "Specialist",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Lisette Barrows",
+      "role": "Administrator",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Antonetta Dibbert",
+      "role": "Team Lead",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Pattie Torp",
+      "role": "CEO",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Fredrick Tromp",
+      "role": "Pastor",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Mrs. Santina Altenwerth PhD",
+      "role": "Coordinator",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Kacey Lind",
+      "role": "Consultant",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Elissa Wisozk MD",
+      "role": "Student",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Lacey Bergstrom",
+      "role": "Entrepreneur",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Dr. Donato Nolan",
+      "role": "Student",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Shyann O'Conner Jr.",
+      "role": "Volunteer",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Charlie McLaughlin",
+      "role": "Teacher",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Johann O'Conner",
+      "role": "Specialist",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Reymundo Mante",
+      "role": "Officer",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Noelia Hand",
+      "role": "Representative",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Gavin Leannon",
+      "role": "Entrepreneur",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Mr. Jamaal Torphy",
+      "role": "Volunteer",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Prof. Caleigh Dibbert",
+      "role": "Coordinator",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Krystel Purdy MD",
+      "role": "Analyst",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Jeramie Swaniawski",
+      "role": "Officer",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Bertrand Gutkowski",
+      "role": "Team Lead",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Henry Treutel",
+      "role": "Analyst",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Norene Batz",
+      "role": "Team Lead",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Miss Lorna Gutmann DDS",
+      "role": "Director",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Maria Rodriguez",
+      "role": "Small Business Owner",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "James Thompson",
+      "role": "Retiree",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Sarah Johnson",
+      "role": "Working Mother",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Michael Chen",
+      "role": "IT Professional",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Linda Washington",
+      "role": "Nurse",
+      "content": "",
+      "rating": 4,
+      "image": null
+    },
+    {
+      "name": "Robert Kim",
+      "role": "Engineer",
+      "content": "",
+      "rating": 5,
+      "image": null
+    },
+    {
+      "name": "Patricia Davis",
+      "role": "Teacher",
+      "content": "",
+      "rating": 4,
+      "image": null
+    }
+  ],
+  "events": [
+    {
+      "title": "Dignissimos ducimus dolor.",
+      "slug": null,
+      "description": "Illum voluptatem earum vel omnis error vel. Possimus expedita occaecati est voluptas. Dolore voluptatibus nihil nulla mollitia vitae non quis. Qui hic ipsa ab ratione dicta. A reprehenderit voluptate explicabo placeat in voluptatibus.",
+      "startsAt": "2026-02-15 03:41:01",
+      "location": "26400 Nitzsche Green Suite 564\nEast Erlingbury, NH 06399-9615",
+      "image": "https://via.placeholder.com/800x600.png/00aa77?text=events+reiciendis"
+    },
+    {
+      "title": "Iste nobis sint labore eligendi.",
+      "slug": null,
+      "description": "Earum ut ut sed aut doloremque vero. Et nobis eos corporis ipsam perspiciatis maxime consequatur eum. Sit et quos quae perferendis fugiat consequatur alias ut. Et facilis deleniti et autem architecto sed facere.",
+      "startsAt": "2026-01-31 17:22:21",
+      "location": "160 Darius Overpass\nEast Karen, FL 37186-8807",
+      "image": "https://via.placeholder.com/800x600.png/0099dd?text=events+eius"
+    },
+    {
+      "title": "Officia provident et nesciunt.",
+      "slug": null,
+      "description": "Esse nemo culpa qui quod et cum. Sint consequatur sed voluptatem maiores veniam cumque. Voluptas sunt enim eum et architecto et maxime rerum. Et vero suscipit nesciunt ea.",
+      "startsAt": "2026-01-26 00:40:00",
+      "location": "860 Hill Curve Apt. 586\nEast Macyborough, MT 63422-7435",
+      "image": "https://via.placeholder.com/800x600.png/003366?text=events+occaecati"
+    },
+    {
+      "title": "Repudiandae numquam temporibus.",
+      "slug": null,
+      "description": "Laudantium et est error qui voluptatem ipsa recusandae est. Et qui et voluptatum exercitationem aliquam. Illo exercitationem qui culpa ipsam necessitatibus excepturi. Voluptatem ad voluptas maiores qui repellat ducimus et. Ullam asperiores nulla provident iste vitae quam et.",
+      "startsAt": "2026-01-04 21:41:52",
+      "location": "766 Wunsch Prairie Suite 948\nVanton, NY 54060",
+      "image": "https://via.placeholder.com/800x600.png/00ff55?text=events+consequatur"
+    },
+    {
+      "title": "Suscipit soluta dicta ea.",
+      "slug": null,
+      "description": "Doloribus rem fugiat aliquam. Quo incidunt laboriosam earum maxime mollitia consectetur est. Perspiciatis eligendi in et ea. Suscipit eius aut quia voluptas sed animi.",
+      "startsAt": "2025-12-22 00:53:11",
+      "location": "475 Modesta Harbor Suite 257\nCruzstad, WY 17482-5786",
+      "image": "https://via.placeholder.com/800x600.png/00bb88?text=events+earum"
+    },
+    {
+      "title": "Eaque rem totam.",
+      "slug": null,
+      "description": "Et ad sit perferendis maxime nulla ut. Quia est et explicabo nihil aut quam minima. Et iure iusto nihil illo dignissimos sit.",
+      "startsAt": "2025-12-15 17:34:44",
+      "location": "692 Kiehn Mount\nNew Alvenaton, MS 73555",
+      "image": "https://via.placeholder.com/800x600.png/002211?text=events+nulla"
+    },
+    {
+      "title": "Ipsam laborum quis.",
+      "slug": null,
+      "description": "Sequi error veniam quis sunt est pariatur inventore. Ipsum tempore maiores sit. Et ut expedita reiciendis sunt veniam consequuntur. Eos quibusdam nihil est facere.",
+      "startsAt": "2025-12-08 19:42:33",
+      "location": "54376 Quigley Forge\nWilkinsonberg, PA 99275-5746",
+      "image": "https://via.placeholder.com/800x600.png/000000?text=events+soluta"
+    },
+    {
+      "title": "Qui sint.",
+      "slug": null,
+      "description": "Voluptas eaque asperiores ut et veritatis molestiae. Qui blanditiis sed tempora est quo asperiores harum. Libero sit perferendis possimus dolorem voluptas reprehenderit maxime. Molestiae minus modi quasi. Inventore accusantium molestiae sunt reiciendis provident.",
+      "startsAt": "2025-11-16 20:16:30",
+      "location": "98615 McGlynn Vista Apt. 785\nNaomiechester, OR 04521",
+      "image": "https://via.placeholder.com/800x600.png/003311?text=events+occaecati"
+    },
+    {
+      "title": "Natus non.",
+      "slug": null,
+      "description": "Rerum nostrum dolorem eligendi sapiente est doloremque vero. Exercitationem ratione non nobis quis in. Sunt porro natus nulla molestiae qui.",
+      "startsAt": "2025-11-09 22:00:51",
+      "location": "686 Emilio Drive\nCarmeloburgh, IL 63095-4726",
+      "image": "https://via.placeholder.com/800x600.png/00ccaa?text=events+omnis"
+    },
+    {
+      "title": "Fugit quia non.",
+      "slug": null,
+      "description": "Mollitia quod dolores ullam modi similique veritatis ut. Dolorum adipisci ab eligendi occaecati distinctio. Consequatur sint aut ab quos et voluptatem laborum. Omnis consequatur voluptas nostrum iste aut. Blanditiis eos eligendi sunt culpa aliquid. Dolorem quaerat praesentium dolorem soluta temporibus dolorem voluptatem.",
+      "startsAt": "2025-11-06 06:08:35",
+      "location": "1356 Florencio Manor Suite 802\nDavismouth, DE 80636",
+      "image": "https://via.placeholder.com/800x600.png/002211?text=events+repellat"
+    },
+    {
+      "title": "Voluptas enim nisi ut.",
+      "slug": null,
+      "description": "Sed qui consequatur modi. Aut aliquam dolore est et non quasi vero culpa. Necessitatibus recusandae reprehenderit optio. Quod sed eos necessitatibus expedita nihil quia.",
+      "startsAt": "2025-11-02 20:47:08",
+      "location": "392 Vandervort Forks Apt. 713\nLake Forestfurt, CO 31141-9357",
+      "image": "https://via.placeholder.com/800x600.png/00ffcc?text=events+hic"
+    },
+    {
+      "title": "Quia ullam aut itaque.",
+      "slug": null,
+      "description": "Voluptates aperiam enim in provident delectus sunt nihil. Aut ea quam minus magnam voluptas. Nemo nesciunt illum non est. Quo odit molestiae quo a recusandae praesentium.",
+      "startsAt": "2025-10-30 00:40:54",
+      "location": "606 Garth Rest Suite 253\nTorpland, MI 70839-7207",
+      "image": "https://via.placeholder.com/800x600.png/00bb11?text=events+nam"
+    },
+    {
+      "title": "Unde quasi.",
+      "slug": null,
+      "description": "Hic esse rerum veritatis ea temporibus fuga quaerat. Blanditiis dolor sint consequatur sed. Ullam adipisci dolorem rerum ad iste. Quia rerum et et ea.",
+      "startsAt": "2025-10-25 15:01:27",
+      "location": "65309 Jesse Course\nWisokyville, ID 22702-5584",
+      "image": "https://via.placeholder.com/800x600.png/00bb55?text=events+eum"
+    },
+    {
+      "title": "Beatae adipisci in soluta.",
+      "slug": null,
+      "description": "Alias earum consequatur consequuntur. Quo aut maxime odio ipsa iusto laborum. Est dolorem illo deleniti ut. Tenetur rerum quam et delectus. Assumenda ducimus ipsum exercitationem.",
+      "startsAt": "2025-10-18 21:08:55",
+      "location": "31850 Carson Harbors Apt. 276\nNorth Barney, GA 49322-4332",
+      "image": "https://via.placeholder.com/800x600.png/00bb00?text=events+illum"
+    },
+    {
+      "title": "Quidem blanditiis enim ut.",
+      "slug": null,
+      "description": "Totam nihil consequuntur ex nisi earum molestias. Omnis blanditiis assumenda qui. Et voluptatum dignissimos sequi. Corporis rerum possimus quam animi eaque qui ab. Quibusdam dicta et rerum maxime incidunt at. Aut et qui praesentium et beatae dolorem.",
+      "startsAt": "2025-10-18 06:41:38",
+      "location": "52488 Lesch Curve Suite 905\nPort Elijah, MO 81423",
+      "image": "https://via.placeholder.com/800x600.png/00aaee?text=events+quasi"
+    },
+    {
+      "title": "Quos quas harum.",
+      "slug": null,
+      "description": "Provident dignissimos non consequuntur dicta eaque quia quis. Eaque recusandae architecto velit et praesentium numquam. Vitae non facilis accusamus voluptatem itaque ex. Voluptas asperiores error voluptatem quia quidem quos aut. Maxime ab voluptatibus est ipsam rerum.",
+      "startsAt": "2025-10-10 11:11:31",
+      "location": "83384 Schneider Lane Suite 795\nTressaview, NH 08908-5978",
+      "image": "https://via.placeholder.com/800x600.png/00ccdd?text=events+incidunt"
+    },
+    {
+      "title": "Sed est enim nobis.",
+      "slug": null,
+      "description": "Repudiandae omnis sunt tempora vitae sint. Sed inventore est dolores. Voluptatibus deleniti nobis accusamus mollitia quia ut. Cum impedit ad repellat ut earum suscipit debitis.",
+      "startsAt": "2025-10-10 08:57:26",
+      "location": "2211 Eden Loop Apt. 563\nPort Brennan, SC 64701",
+      "image": "https://via.placeholder.com/800x600.png/0000dd?text=events+sapiente"
+    },
+    {
+      "title": "Neque eos officiis.",
+      "slug": null,
+      "description": "Id sed velit et eum quia sit. Quas esse incidunt fugit qui nesciunt eligendi reprehenderit. Tempora dolore quis aut laborum. Ut ut similique molestiae praesentium quia facilis.",
+      "startsAt": "2025-10-09 22:05:31",
+      "location": "28563 Rolfson Gardens Suite 380\nFaefort, ID 22224",
+      "image": "https://via.placeholder.com/800x600.png/0055cc?text=events+et"
+    },
+    {
+      "title": "Ut ut consequuntur voluptas.",
+      "slug": null,
+      "description": "Asperiores aut aut ea soluta eaque. Ullam recusandae consequatur quaerat. Omnis aut atque est cumque corrupti nemo. Commodi officiis officia asperiores id aut.",
+      "startsAt": "2025-10-04 16:13:15",
+      "location": "2387 Abdullah Springs\nNew America, TN 80852",
+      "image": "https://via.placeholder.com/800x600.png/0044cc?text=events+itaque"
+    },
+    {
+      "title": "Velit voluptas expedita.",
+      "slug": null,
+      "description": "Illum voluptatibus maxime aut. Esse qui aut tenetur corporis perspiciatis aliquam non explicabo. Explicabo est facere quas illum soluta deserunt adipisci est.",
+      "startsAt": "2025-09-19 17:37:26",
+      "location": "2518 Devan Landing\nPort Kiaratown, AL 96915",
+      "image": "https://via.placeholder.com/800x600.png/000011?text=events+libero"
+    },
+    {
+      "title": "Error ipsam quaerat.",
+      "slug": null,
+      "description": "Officia sit autem ipsum. Porro vel eligendi quos qui aut velit assumenda iure. Mollitia et autem optio accusamus aliquid. Labore dicta eligendi omnis laboriosam deleniti. Et dignissimos et optio. Qui enim harum deleniti.",
+      "startsAt": "2025-09-19 16:15:30",
+      "location": "5382 Murray Junction\nSouth Adela, MS 40635-1676",
+      "image": "https://via.placeholder.com/800x600.png/00aa55?text=events+dolorum"
+    },
+    {
+      "title": "Ratione corporis dolore omnis.",
+      "slug": null,
+      "description": "Repellat pariatur tempora dolor enim similique eum repudiandae. Qui error sint dolores eveniet. Repellendus aliquid sint aut enim expedita qui. Quisquam quis sunt incidunt nemo reprehenderit minus perspiciatis soluta. Accusantium et esse nisi iste rerum necessitatibus deserunt eum. Minima quia at incidunt reprehenderit veniam dolorum dolores.",
+      "startsAt": "2025-09-16 16:26:09",
+      "location": "47220 Toby Ferry Suite 090\nLake Hallie, AR 76519",
+      "image": "https://via.placeholder.com/800x600.png/0099dd?text=events+perspiciatis"
+    },
+    {
+      "title": "Culpa beatae aliquam.",
+      "slug": null,
+      "description": "Quae sed placeat minima atque debitis est quaerat. Veniam nam minus aut dicta animi nihil. Repellat delectus fuga quod deserunt perferendis.",
+      "startsAt": "2025-04-27 09:46:05",
+      "location": "77251 Hellen Expressway Suite 395\nLake Michael, AZ 86800-4312",
+      "image": "https://via.placeholder.com/800x600.png/00ee33?text=events+quis"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What documents do I need to bring for tax preparation?",
+      "answer": "Please bring your W-2s, 1099s, receipts for deductions, previous year's tax return, Social Security cards for all family members, and any other relevant tax documents. We'll provide you with a complete checklist when you schedule your appointment.",
+      "category": "Tax Services"
+    },
+    {
+      "question": "How much does tax preparation cost?",
+      "answer": "Our tax preparation fees are competitive and transparent with no hidden costs. Pricing varies based on the complexity of your return. We offer free consultations to discuss your needs and provide an accurate quote.",
+      "category": "Tax Services"
+    },
+    {
+      "question": "Do you guarantee maximum refunds?",
+      "answer": "Yes! We guarantee you'll get your maximum tax refund. Our certified tax preparers identify all eligible deductions and credits to ensure you receive every dollar you're entitled to.",
+      "category": "Tax Services"
+    },
+    {
+      "question": "Can you help with back taxes or IRS issues?",
+      "answer": "Absolutely. We provide audit support and representation, help with back tax filings, and offer tax planning consultations to minimize future liabilities. Our team can guide you through complex IRS situations.",
+      "category": "Tax Services"
+    },
+    {
+      "question": "How quickly can I get my refund?",
+      "answer": "With our e-filing service, most refunds are processed within 21 days by the IRS. We use secure, IRS-approved software to ensure fast and accurate processing of your return.",
+      "category": "Tax Services"
+    },
+    {
+      "question": "What immigration services do you provide?",
+      "answer": "We provide non-attorney assistance with immigration document preparation including forms for visas, work permits, green cards, and citizenship applications. We help organize documents, review forms, and guide you through the process.",
+      "category": "Immigration Services"
+    },
+    {
+      "question": "Are you licensed attorneys?",
+      "answer": "No, we are not licensed attorneys. We provide document preparation services and guidance on immigration forms. For complex legal cases requiring legal advice, we recommend consulting with a licensed immigration attorney.",
+      "category": "Immigration Services"
+    },
+    {
+      "question": "How long does the immigration process take?",
+      "answer": "Processing times vary depending on the type of application and current USCIS workload. We help ensure your documents are properly prepared and submitted to avoid delays. Our clients have praised our quick turnaround times and successful approvals.",
+      "category": "Immigration Services"
+    },
+    {
+      "question": "Do you help with document translation?",
+      "answer": "Yes, we provide guidance on required evidence and translations for your immigration applications. We can help you understand what documents need to be translated and connect you with certified translation services.",
+      "category": "Immigration Services"
+    },
+    {
+      "question": "What tag and title services do you offer?",
+      "answer": "We offer vehicle registration renewals, title transfers for sales/gifts/inheritance, duplicate titles and tags, handicap placards, specialty plates, and MDOT-compliant services for commercial vehicles. Skip the long MVA lines!",
+      "category": "Tag and Title"
+    },
+    {
+      "question": "Can I get same-day service for tag and title?",
+      "answer": "Yes! With our efficient process, you can often handle everything in one visit, often same-day. We're open five days a week and much faster than waiting in MVA lines.",
+      "category": "Tag and Title"
+    },
+    {
+      "question": "What documents do I need for title transfer?",
+      "answer": "You'll need the current title, bill of sale, valid ID, and insurance information. For gifts or inheritance, additional documentation may be required. We'll guide you through the specific requirements for your situation.",
+      "category": "Tag and Title"
+    },
+    {
+      "question": "What are your hours for notary and fingerprinting services?",
+      "answer": "Our notary and FBI fingerprinting services are available Monday through Friday from 9 AM to 6 PM. Walk-ins are welcome during business hours, and we offer mobile notary services upon request.",
+      "category": "Notary Services"
+    },
+    {
+      "question": "What do I need to bring for FBI fingerprinting?",
+      "answer": "Bring a valid government-issued photo ID and any paperwork from your employer or agency requesting the background check. We use electronic fingerprinting for accurate submissions to FBI and state agencies.",
+      "category": "Notary Services"
+    },
+    {
+      "question": "Do you offer mobile notary services?",
+      "answer": "Yes, we offer mobile notary services upon request. This is convenient for document signing at your location. Contact us to schedule and discuss availability and fees for mobile services.",
+      "category": "Notary Services"
+    },
+    {
+      "question": "What types of life insurance do you offer?",
+      "answer": "We offer term life, whole life, and universal life insurance options. We work with top providers to find the best coverage for your family's needs and budget, including integration with estate planning and retirement strategies.",
+      "category": "Life Insurance"
+    },
+    {
+      "question": "How do you determine how much coverage I need?",
+      "answer": "We conduct a comprehensive needs assessment considering your income, debts, family size, future expenses, and financial goals. We'll help you determine the right coverage amount to protect your family's financial future.",
+      "category": "Life Insurance"
+    },
+    {
+      "question": "What makes Geetee Management Services different?",
+      "answer": "We're your one-stop shop for tax, immigration, and administrative services. Our certified professionals provide personalized service, competitive pricing with no hidden fees, and we truly go the extra mile to build lasting customer relationships.",
+      "category": "General"
+    },
+    {
+      "question": "Do you offer payment plans or financing?",
+      "answer": "We offer competitive pricing and work with clients to find payment solutions that fit their budget. Contact us to discuss payment options for your specific services.",
+      "category": "General"
+    },
+    {
+      "question": "How do I schedule an appointment?",
+      "answer": "You can call us at 410-929-9388, email geeteemanagement@gmail.com, or visit our office at 8310 Liberty Road, Windsor Mill, MD 21244. We're open Monday-Friday, 9 AM-6 PM.",
+      "category": "General"
+    },
+    {
+      "question": "Do you serve clients outside of Windsor Mill?",
+      "answer": "Yes! While we're proudly based in Windsor Mill, Maryland, we serve clients throughout the greater Baltimore area and beyond. Many of our services can be handled remotely or with minimal in-person visits.",
+      "category": "General"
+    },
+    {
+      "question": "What ID should I bring?",
+      "answer": "Valid government-issued photo ID (state ID, driver’s license, or passport). Name on form must match \r\nID.",
+      "category": "Services"
+    }
+  ],
+  "team": [
+    {
+      "name": "Mr. Percy Irefin",
+      "position": "CEO",
+      "bio": "Mr. Percy Irefin has been practicing immigration Consultancy with a passion for over 3 years and has completed numerous training and certification in Immigration documents preparation.",
+      "photo": "team/c0Frm2WjZeSJ0jFQPjEyb2FTHx5g6DGkGz6mDOhW.jpg"
+    },
+    {
+      "name": "Mrs Janet Irefin",
+      "position": "Management",
+      "bio": "",
+      "photo": "team/Ot17931ZITuqjwLDcdhdpsUESEcfFIGCiOuE9s7r.jpg"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Title Service Agent License",
+      "description": "This certificate indicates that the entity is licensed as a Title Service Agent in accordance with the application provisions of the Maryland Vehicle Law, to engage in the business of transporting to and from the Administration, Motor Vehicle Certifications of Title, Registrations, Driver's Licenses, Certified Copies of Records and other related documents.",
+      "image": null,
+      "issuer": "Maryland Department of Transportation Motor Vehicle Administration"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Camilla Willms DDS",
+      "logo": "https://via.placeholder.com/200x200.png/001199?text=business+aut"
+    },
+    {
+      "name": "Miss Yasmeen Sanford I",
+      "logo": null
+    },
+    {
+      "name": "Alene Schinner III",
+      "logo": "https://via.placeholder.com/200x200.png/004455?text=business+praesentium"
+    },
+    {
+      "name": "Alessandro Grant",
+      "logo": "https://via.placeholder.com/200x200.png/00aa44?text=business+enim"
+    }
+  ],
+  "settings": {
+    "site_name": "Geetee Management Services",
+    "site_tagline": "Tax & Immigration Consulting Firm",
+    "site_description": "Geetee Management Services - Always Going the Extra Mile, Building Lasting Customer Relationships. Your trusted partner in tax, and essential administrative solutions.",
+    "site_logo": "",
+    "site_favicon": "",
+    "site_timezone": "UTC",
+    "site_maintenance_mode": "0",
+    "seo_keywords": "Tax preparation, notary services, FBI fingerprinting, life insurance, tag and title services, Windsor Mill Maryland, Geetee Management Services, Eminent One. fingerprinting services, livescan fingerprinting, FD-258 fingerprinting, mobile \r\nfingerprinting, FBI background check, fingerprinting near me\r\nLong-tail keywords: same-day livescan fingerprinting, livescan for teacher background check, mobile \r\nfingerprinting for businesses, FD-258 ink cards",
+    "seo_google_analytics": "",
+    "seo_google_tag_manager": "",
+    "seo_facebook_pixel": "",
+    "facebook_url": "https://facebook.com/facebook",
+    "twitter_url": "https://twitter.com/geetee",
+    "instagram_url": "https://instagram.com/instagram",
+    "linkedin_url": "https://linkedin.com/geetee",
+    "youtube_url": "https://youtube.com/geetee",
+    "theme_primary_color": "#1f098b",
+    "theme_secondary_color": "#e81313",
+    "theme_accent_color": "#28a745",
+    "theme_text_color": "#000000",
+    "theme_background_color": "#ffffff",
+    "theme_font_family": "Poppins",
+    "contact_phone": "857-472-4847",
+    "contact_email": "geeteemanagement@gmail.com",
+    "contact_address": "8310 Liberty Road, Windsor Mill, MD 21244",
+    "contact_hours": "Monday–Friday, 9 AM–6 PM",
+    "contact_fax": "",
+    "contact_whatsapp": "+18574724847",
+    "tiktok_url": "https://tiktok.com/geetee",
+    "pinterest_url": "",
+    "telegram_url": "https://telegram.com/geetee",
+    "copyright_text": "© 2025 Geetee Management Services LLC. All rights reserved.",
+    "show_contact_in_header": "1",
+    "show_social_in_header": "1",
+    "office_hours": "Monday–Friday, 9 AM–6 PM",
+    "general_privacy_policy_url": "",
+    "general_terms_url": "",
+    "general_registration_enabled": "1",
+    "general_max_upload_size": "10",
+    "general_allowed_file_types": "jpg,jpeg,png,gif,pdf,doc,docx",
+    "site_address": "8310 Liberty Road, Windsor Mill, MD 21244",
+    "seo_title": "Geetee Management Services - Tax & Immigration Consulting",
+    "seo_description": "Professional tax preparation, immigration consulting, notary services, FBI fingerprinting, life insurance, and tag & title services in Windsor Mill, Maryland.",
+    "google_analytics_id": "",
+    "google_tag_manager_id": "",
+    "primary_color": "#02134f",
+    "secondary_color": "#6c757d",
+    "font_family": "Inter, sans-serif",
+    "enable_dark_mode": "0",
+    "timezone": "UTC",
+    "date_format": "Y-m-d",
+    "time_format": "H:i:s",
+    "posts_per_page": "10",
+    "enable_comments": "1",
+    "enable_registration": "1",
+    "maintenance_mode": "0",
+    "privacy_content": "<p>We store minimal personal information solely to complete fingerprint submissions. Fingerprints and</p><p>personal data are submitted only to the specified agency. We retain FD-258 cards for the required days</p><p>before secure destruction.</p>",
+    "terms_content": "<p>We store minimal personal information solely to complete fingerprint submissions. Fingerprints and</p><p>personal data are submitted only to the specified agency. We retain FD-258 cards for the required days</p><p>before secure destruction.</p>",
+    "cookies_content": "<p>We store minimal personal information solely to complete fingerprint submissions. Fingerprints and</p><p>personal data are submitted only to the specified agency. We retain FD-258 cards for the required days</p><p>before secure destruction.</p>",
+    "about_full_name": "Geetee Management Services LLC",
+    "about_location": "Windsor Mill, MD",
+    "about_founded": "2022",
+    "about_tagline": "Always Going the Extra Mile: Building Lasting Customer Relationships",
+    "about_description_content": "<p>Located in the heart of Windsor Mill, Maryland, we are dedicated to providing comprehensive, reliable, and personalized services to individuals, families, and businesses. With a commitment to excellence and customer satisfaction, our team of experienced professionals ensures that every client receives tailored support to navigate complex financial, legal, and administrative processes.</p>",
+    "about_mission_content": "<p>Geetee Management Services LLC was founded in 2022 with a mission to empower families and individuals through expert guidance in tax and everyday administrative needs. As a non-profit organization dedicated to human services, we combine professional expertise with a passion for community support.</p>",
+    "about_vision_content": "<p>We believe in transparency, integrity, and innovation. From helping families secure financial protection to assisting with everyday administrative needs, we handle each case with the utmost care.</p>",
+    "about_cell": "857-472-4847",
+    "about_hours": "Monday–Friday, 9 AM–6 PM",
+    "about_type": "Non-profit organization dedicated to human services",
+    "about_community_focus_content": "<p>Proudly serving the Windsor Mill community and beyond since 2022</p>",
+    "about_features_json": "[\r\n                {\"title\":\"Accredited by the industry\",\"description\":\"Industry accreditation is a mark of credibility, professionalism, and excellence. It signifies that a business, organization meets the highest standards.\",\"icon\":\"accredited\"},\r\n                {\"title\":\"Truthfulness & strong ethics\",\"description\":\"In today's competitive business world, trust is a key factor when choosing an agency to work with. A trusted agency builds lasting relationships.\",\"icon\":\"ethics\"},\r\n                {\"title\":\"Reducing expenses\",\"description\":\"Cost-saving is crucial of financial management for businesses and individuals. Whether you are running a startup or managing personal finances.\",\"icon\":\"expenses\"}\r\n            ]",
+    "about_statistics_json": "[\r\n                {\"number\":\"15\",\"label\":\"Awards for excellent consulting service\",\"suffix\":\"\"},\r\n                {\"number\":\"136\",\"label\":\"Satisfied clients served\",\"suffix\":\"+\"}\r\n            ]",
+    "about_services_json": "[\r\n                {\"title\":\"Tax Preparation and Filing\",\"description\":\"We specialize in professional income tax preparation and online tax filing for individuals, families, and small businesses. Our experts ensure you get your maximum tax refund guaranteed by identifying all eligible deductions, credits, and incentives.\",\"icon\":\"financial\",\"details\":[\"Federal and state tax returns\",\"E-filing for faster refunds\",\"Audit support and representation\",\"Tax planning consultations\",\"Complex situations handling\"]},\r\n                {\"title\":\"Financial Protection Strategies with Life Insurance\",\"description\":\"Protect your family's future with our tailored life insurance solutions. We work with top providers to offer strategies that provide financial security in times of need.\",\"icon\":\"protection\",\"details\":[\"Term life, whole life, and universal life insurance\",\"Needs assessment for coverage amounts\",\"Policy comparisons from multiple carriers\",\"Estate planning integration\",\"Ongoing policy reviews\"]},\r\n                {\"title\":\"Tag and Title Services\",\"description\":\"Skip the long lines at the Maryland Motor Vehicle Administration (MVA). We offer fast, convenient, and affordable tag and title services right here in Maryland, open five days a week.\",\"icon\":\"vehicle\",\"details\":[\"Vehicle registration renewals\",\"Title transfers for sales, gifts, or inheritance\",\"Duplicate titles and tags\",\"Handicap placards and specialty plates\",\"MDOT-compliant services for commercial vehicles\"]},\r\n                {\"title\":\"FBI Fingerprinting and Notary Services\",\"description\":\"Available Monday through Friday from 9 a.m. to 6 p.m., our FBI fingerprinting and notary services are secure and professional.\",\"icon\":\"notary\",\"details\":[\"Electronic fingerprinting for background checks\",\"Submissions to FBI and state agencies\",\"Document notarization services\",\"Mobile notary options available\",\"Walk-ins welcome during business hours\"]},\r\n                {\"title\":\"Professional Photography\",\"description\":\"Capture your special moments with our in-house professional photographer specializing in event and commercial photography.\",\"icon\":\"photography\",\"details\":[\"Event coverage: Weddings, birthdays, corporate events\",\"Commercial shoots: Product photography, headshots, real estate\",\"Photo editing and digital delivery\",\"Custom packages tailored to your budget\"]},\r\n                {\"title\":\"Copy, Print, and Scan Services\",\"description\":\"Convenient on-site black and white printing, copying, and scanning for all your document needs.\",\"icon\":\"printing\",\"details\":[\"High-volume copying and printing\",\"Scanning to digital formats (PDF, JPEG)\",\"Binding and laminating options\",\"Self-service or assisted use\"]}\r\n            ]",
+    "about_values_json": "[\r\n                {\"title\":\"Integrity\",\"description\":\"Honest and ethical practices in every interaction.\"},\r\n                {\"title\":\"Excellence\",\"description\":\"Striving for the highest standards in service delivery.\"},\r\n                {\"title\":\"Empathy\",\"description\":\"Understanding and addressing your unique needs.\"},\r\n                {\"title\":\"Innovation\",\"description\":\"Utilizing the latest tools and methods for better results.\"}\r\n            ]",
+    "about_why_choose_us_json": "[\r\n                {\"title\":\"Expertise and Reliability\",\"description\":\"Our certified professionals bring years of experience in tax preparation, financial consulting, and related fields.\"},\r\n                {\"title\":\"Convenience\",\"description\":\"One-stop shop for a wide range of services, saving you time and effort.\"},\r\n                {\"title\":\"Affordability\",\"description\":\"Competitive pricing with no hidden fees, ensuring value for every service.\"},\r\n                {\"title\":\"Customer-Centric Approach\",\"description\":\"We prioritize building long-term relationships through personalized service and going the extra mile.\"},\r\n                {\"title\":\"Community Focus\",\"description\":\"Proudly serving the Windsor Mill community and beyond since 2022.\"}\r\n            ]",
+    "about_testimonials_json": "[\r\n                {\"content\":\"My family finally got our work permit approved and delivered through Geetee after so much frustration with another firm.\",\"author\":\"A.O.\",\"role\":\"Client\"},\r\n                {\"content\":\"They have a superb turnaround time in preparation of documents.\",\"author\":\"A.J.\",\"role\":\"Client\"}\r\n            ]",
+    "about_certifications_json": "[\r\n                \"Tax Preparation (Comptroller Certification)\",\r\n                \"Notary Public\",\r\n                \"FBI Fingerprinting Services\"\r\n            ]"
+  }
+}

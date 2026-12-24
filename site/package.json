@@ -1,0 +1,14 @@
+{
+  "name": "geetee-web-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export-content": "tsc -p tsconfig.json && node build/export-content.js",
+    "build": "tsc -p tsconfig.json && node build/generate.js",
+    "clean": "rm -rf build dist"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "@types/node": "22.10.2"
+  }
+}

@@ -45,3 +45,8 @@ yarn-error.log
 Thumbs.db
 *.swp
 *~
+
+# ---- Static site (site/) ----
+/site/node_modules
+/site/build
+/site/dist
