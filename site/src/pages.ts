@@ -110,7 +110,7 @@ export function home(content: Content): Output {
              const bg = media(slide.backgroundImage) ?? "/assets/img/hero/bg.jpg";
              return `<div class="swiper-slide" data-title="${esc(slide.title)}">
             <div class="tp-hero-singles p-relative">
-               <div class="tp-hero-bg bg-position" data-background="${esc(bg)}"></div>
+               <div class="tp-hero-bg bg-position" data-background="${esc(bg)}" style="background-image:url('${esc(bg)}')"></div>
                <div class="tp-hero-overlay-left" aria-hidden="true"></div>
                <div class="container">
                   <div class="row align-items-end">

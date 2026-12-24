@@ -56,8 +56,7 @@ const STYLESHEETS = [
   "custom.css",
   "nice-select.css",
   "custom-animation.css",
-  "slider-container.css",
-  "responsive-behavior.css",
+  // slider-container.css and responsive-behavior.css exist but are empty.
   "blog-pagination.css",
   "nested-submenu-fix.css",
 ];
@@ -540,6 +539,17 @@ ${STYLESHEETS.map((f) => `   <link href="/assets/css/${f}" rel="stylesheet">`).j
        * footer but makes fields invisible on the light contact form. Restore a
        * visible edge there, and give all controls a clear focus ring.
        */
+      /*
+       * Every theme script is deferred, so there is a window between first
+       * paint and Swiper initialising. Without this the hero paints all of its
+       * slides stacked on top of each other, with no background. Show only the
+       * first slide until Swiper takes over and adds its own classes.
+       */
+      .tp-hero-slider-zoom:not(.swiper-initialized):not(.swiper-container-initialized)
+         .swiper-slide:not(:first-child) {
+         display: none;
+      }
+
       .tp-contact-form .form-control {
          border: 1px solid #ced4da;
       }
