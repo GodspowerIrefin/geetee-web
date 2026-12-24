@@ -550,6 +550,28 @@ ${STYLESHEETS.map((f) => `   <link href="/assets/css/${f}" rel="stylesheet">`).j
          display: none;
       }
 
+      /*
+       * Once Swiper is running, drive the crossfade from the active class.
+       *
+       * The fade effect is supposed to set each slide's opacity inline, but the
+       * build bundled with this theme leaves every slide at opacity 1, so all of
+       * them paint on top of each other. That stays hidden only while the last
+       * slide's background image covers the rest — before those images load,
+       * every slide's text shows at once.
+       *
+       * !important is required because it overrides those inline values. The
+       * bundled stylesheet already sets transition-property: opacity on these
+       * slides, so the crossfade still animates.
+       */
+      .tp-hero-slider-zoom.swiper-initialized .swiper-slide,
+      .tp-hero-slider-zoom.swiper-container-initialized .swiper-slide {
+         opacity: 0 !important;
+      }
+      .tp-hero-slider-zoom.swiper-initialized .swiper-slide-active,
+      .tp-hero-slider-zoom.swiper-container-initialized .swiper-slide-active {
+         opacity: 1 !important;
+      }
+
       .tp-contact-form .form-control {
          border: 1px solid #ced4da;
       }
