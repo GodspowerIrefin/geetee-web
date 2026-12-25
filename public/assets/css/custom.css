@@ -6,10 +6,22 @@ header, .header, #header-sticky, .tp-header-area, .tp-header-2-wrap, .tp-header-
   overflow-x: clip;
 }
 
-/* Prevent wide containers from exceeding viewport width */
+/* Prevent wide containers from exceeding viewport width, and give the header
+   rows a gutter. The sticky nav row uses a bare .container-1690, which carries
+   no padding of its own, so the logo and the CTA sat flush against the edges. */
 header .container-1690,
 .header .container-1690 {
   max-width: 100%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+@media (min-width: 1200px) {
+  header .container-1690,
+  .header .container-1690 {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
 }
 
 /* Keep header right-side items tidy */
@@ -68,3 +80,21 @@ header .container-1690,
   100% { transform: scale(1.16); }
 }
 
+
+/* Brand logo sizing — the mark is square, so cap it by height */
+.tp-header-logo img,
+.tpoffcanvas__logo img,
+.cm-search-logo img {
+  height: 72px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 575px) {
+  .tp-header-logo img,
+  .tpoffcanvas__logo img,
+  .cm-search-logo img {
+    height: 56px;
+  }
+}
